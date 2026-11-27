@@ -1,3 +1,24 @@
-<h1>FullStack Senac</h1>
+<!-- Cabeçalho fixo visível em todas as telas -->
+<header style="background: #1976d2; color: white; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center;">
+    <h1 style="margin: 0;">Portal dos Heróis (SPA)</h1>
+    <nav style="display: flex; gap: 12px;">
+        <a mat-button routerLink="/herois" routerLinkActive="link-ativo" style="color: white;">
+          <mat-icon>list</mat-icon> Catálogo
+        </a>
+        <a mat-button routerLink="/sobre" routerLinkActive="link-ativo" style="color: white;">
+          <mat-icon>info</mat-icon> Sobre
+        </a>
+      </nav>
+  </header>
 
-<app-hero-list></app-hero-list>
+  
+  <!-- O Angular desenha o componente da rota ativa EXATAMENTE aqui -->
+  <main style="padding: 20px; max-width: 1100px; margin: 0 auto;">
+    <router-outlet></router-outlet>
+  </main>
+  
+  <!-- Rodapé fixo em todas as páginas -->
+  <footer style="text-align: center; padding: 16px; color: #668; border-top: 1px solid #ddd;">
+    <p>© 2026 Senac RJ — Formação Full-Stack</p>
+  </footer>
+  
